@@ -7,20 +7,20 @@ I build stuff for [CatCode](https://catcodehq.com) :3
 </p>
 
 ## Stuff I made
-- [SUT Smart Bus](https://github.com/CoriumCake/SutSmartBus) - Campus bus tracking: a Flutter app, a FastAPI backend and ESP32s on the buses
-- [CatSim](https://sim.catcodehq.com) - ESP32 and Arduino simulator in the browser
-- iTree - Garden sensors on the ESP32 with a web dashboard (private)
-- [SHIFT](https://smile-fest-shift.vercel.app) - Multiplayer cipher game for the CS booth at SUT Smile Fest
-- Artist portfolio and print store on Cloudflare (private)
-- [SimpleRemote](https://github.com/CoriumCake/SimpleRemote) - Use your phone's IR blaster as an AC and TV remote
-- [jodbill](https://jodbill.catcodehq.com) - Dorm water and electricity bills, read from a photo of the meter
-- [Archino](https://github.com/CoriumCake/archino) - Arduino and ESP32 uploader in Rust, with a GUI and a TUI
+- [SUT Smart Bus](https://github.com/CoriumCake/SutSmartBus) tracks the campus buses. It has a Flutter app, a FastAPI backend and an ESP32 on each bus.
+- [CatSim](https://sim.catcodehq.com) simulates an ESP32 or an Arduino in the browser.
+- iTree reads garden sensors on an ESP32 and shows them on a web dashboard. The repo is private.
+- [SHIFT](https://smile-fest-shift.vercel.app) is a multiplayer cipher game for the Computer Science booth at SUT Smile Fest.
+- I built a portfolio and print store for an artist on Cloudflare. The repo is private.
+- [SimpleRemote](https://github.com/CoriumCake/SimpleRemote) uses your phone's IR blaster to control air conditioners and TVs.
+- [jodbill](https://jodbill.catcodehq.com) tracks dorm water and electricity bills and reads the number from a photo of the meter.
+- [Archino](https://github.com/CoriumCake/archino) is a Rust tool that uploads sketches to an ESP32, with a GUI and a terminal UI.
 
 ### Other things
-- [Overlayr](https://overlayr.app) - Translates the text in games, right on the screen
-- [minas-cli](https://github.com/CoriumCake/minas-cli) - A NAS in one command: `npx minas-cli`
-- [OtterPlanner](https://otterplanner.vercel.app) - Course planner for Thai universities
-- [SUT e-Learning Scraper](https://github.com/CoriumCake/SutElearningScraper) - Download all your course files at once
-- [VibeWay](https://github.com/CoriumCake/vibeway) - See how much AI quota you have left, in Waybar
+- [Overlayr](https://overlayr.app) translates the text in a game and draws the translation over the original.
+- [minas-cli](https://github.com/CoriumCake/minas-cli) turns a folder into a NAS with one command, `npx minas-cli`.
+- [OtterPlanner](https://otterplanner.vercel.app) plans course schedules for Thai universities.
+- [SUT e-Learning Scraper](https://github.com/CoriumCake/SutElearningScraper) downloads all your course files at once.
+- [VibeWay](https://github.com/CoriumCake/vibeway) shows how much AI quota you have left in Waybar.
 
-Private repos: happy to walk through the code. [akkharawat.ratt@gmail.com](mailto:akkharawat.ratt@gmail.com)
+Some repos are private. Email me at [akkharawat.ratt@gmail.com](mailto:akkharawat.ratt@gmail.com) and I can walk you through the code.
