@@ -14,7 +14,7 @@ I build stuff for [CatCode](https://catcodehq.com) :3
 - Artist portfolio and print store on Cloudflare (private)
 - [SimpleRemote](https://github.com/CoriumCake/SimpleRemote) - Use your phone's IR blaster as an AC and TV remote
 - [jodbill](https://github.com/CoriumCake/jodbill) - Dorm water and electricity bills, read from a photo of the meter
-- Archino - Arduino and ESP32 uploader in Rust, with a GUI and a TUI (private)
+- [Archino](https://github.com/CoriumCake/archino) - Arduino and ESP32 uploader in Rust, with a GUI and a TUI
 
 ### Other things
 - [Overlayr](https://overlayr.app) - Translates the text in games, right on the screen
