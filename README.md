@@ -1,39 +1,26 @@
-## Hi, I'm CoriumCake
+# CoriumCake
 
-Student developer at Suranaree University of Technology (SUT), and founder of
-[CatCode](https://catcodehq.com). I build desktop apps in Rust, web apps on
-Cloudflare and Supabase, mobile apps in Flutter, and IoT systems on the ESP32,
-from the firmware through the server to the dashboard.
+I build stuff for [CatCode](https://catcodehq.com) :3
 
-- **Languages:** Rust · TypeScript · Dart · Python · PHP · C++ · Kotlin
-- **Web & mobile:** React · Next.js · Astro · Flutter · React Native (Expo) · Tauri
-- **Cloud & backend:** Cloudflare Workers, D1, R2, Access · Supabase · FastAPI · MySQL · Docker · GitHub Actions
-- **Hardware:** ESP32 · Arduino · BLE · MQTT
+<p align=center>
+  <img src="https://skillicons.dev/icons?i=rust,ts,dart,flutter,kotlin,py,cpp,php,react,nextjs,astro,cloudflare,supabase,docker,arduino" alt="Rust, TypeScript, Dart, Flutter, Kotlin, Python, C++, PHP, React, Next.js, Astro, Cloudflare, Supabase, Docker, Arduino" />
+</p>
 
-**Contact:** [akkharawat.ratt@gmail.com](mailto:akkharawat.ratt@gmail.com)
+## Stuff I made
+- [SUT Smart Bus](https://github.com/CoriumCake/SutSmartBus) - Campus bus tracking: a Flutter app, a FastAPI backend and ESP32s on the buses
+- [CatSim](https://sim.catcodehq.com) - ESP32 and Arduino simulator in the browser
+- iTree - Garden sensors on the ESP32 with a web dashboard (private)
+- [SHIFT](https://smile-fest-shift.vercel.app) - Multiplayer cipher game for the CS booth at SUT Smile Fest
+- Artist portfolio and print store on Cloudflare (private)
+- [SimpleRemote](https://github.com/CoriumCake/SimpleRemote) - Use your phone's IR blaster as an AC and TV remote
+- [jodbill](https://github.com/CoriumCake/jodbill) - Dorm water and electricity bills, read from a photo of the meter
+- Archino - Arduino and ESP32 uploader in Rust, with a GUI and a TUI (private)
 
----
+### Other things
+- [Overlayr](https://overlayr.app) - Translates the text in games, right on the screen
+- [minas-cli](https://github.com/CoriumCake/minas-cli) - A NAS in one command: `npx minas-cli`
+- [OtterPlanner](https://otterplanner.vercel.app) - Course planner for Thai universities
+- [SUT e-Learning Scraper](https://github.com/CoriumCake/SutElearningScraper) - Download all your course files at once
+- [VibeWay](https://github.com/CoriumCake/vibeway) - See how much AI quota you have left, in Waybar
 
-### Featured work
-
-Some of these repositories are private.
-I'm happy to walk through the code: email me at [akkharawat.ratt@gmail.com](mailto:akkharawat.ratt@gmail.com).
-
-| Project | What it is | Built with |
-|---|---|---|
-| **[SUT Smart Bus](https://github.com/CoriumCake/SutSmartBus)** | Campus bus tracking system for SUT: a mobile app, the backend API and the ESP32 firmware on the buses, in one monorepo. | Flutter · FastAPI · Docker Compose · Cloudflare Tunnel · ESP32 |
-| **[CatSim](https://sim.catcodehq.com)** | ESP32 and Arduino simulator in the browser: wire parts on a canvas, run a sketch, and watch the serial monitor and an MQTT dashboard. | TypeScript · Vite · Vitest · Playwright · Cloudflare |
-| **iTree** <br><sub>private</sub> | Garden monitoring: ESP32 sensor boards with BLE setup, an offline queue and OTA updates, reporting to a dashboard with history, maps and role-based access for gardens and members. | ESP32 (C++) · PHP · MySQL · Docker · GitHub Actions |
-| **[SHIFT](https://smile-fest-shift.vercel.app)** <br><sub>private</sub> | Multiplayer Caesar-cipher game played by visitors at the Computer Science booth of SUT Smile Fest. Players join a room from their phones, and the host screen shows a live, animated scoreboard. Players who drop out can rejoin. | Next.js · Postgres · Docker · Cloudflare Tunnel · Vercel |
-| **Artist portfolio & print store** <br><sub>private</sub> | Portfolio, CMS and print shop on the edge, with checkout and print-on-demand fulfilment, a CMS behind Zero Trust sign-in, and deploys from CI. | React · Cloudflare Workers, D1, R2, Access · Drizzle · Stripe |
-| **[SimpleRemote](https://github.com/CoriumCake/SimpleRemote)** | Infrared remote for Android phones with an IR blaster. Real air-conditioner state control, guided setup, a home-screen widget and about 7,000 built-in code sets. | Kotlin · Jetpack Compose · NDK (C/C++) |
-| **[jodbill](https://github.com/CoriumCake/jodbill)** | Water and electricity bill tracker for dorms and condos: projects the month-end bill, and reads meter photos with on-device OCR or Gemini vision. | React · TypeScript · Tesseract.js · Supabase |
-| **Archino** <br><sub>private</sub> | Rust tool for uploading Arduino and ESP32 sketches, with a native GUI and a terminal UI: detects ports and boards, uploads, and opens a serial monitor. | Rust · egui (eframe) · ratatui · arduino-cli |
-
-### More projects
-
-- **[Overlayr](https://overlayr.app)** (private): a real-time translation overlay for games that reads the text on screen and draws the translation over it (Rust, ONNX Runtime, Cloudflare Workers AI).
-- **[minas-cli](https://github.com/CoriumCake/minas-cli)**: a zero-config NAS from your terminal (`npx minas-cli`), with an SSH tunnel, JWT sessions and rate limiting.
-- **[OtterPlanner](https://otterplanner.vercel.app)** (private): course planning for Thai universities (Next.js, Supabase).
-- **[SUT e-Learning Scraper](https://github.com/CoriumCake/SutElearningScraper)**: a Chrome extension that saves course materials into tidy folders.
-- **[VibeWay](https://github.com/CoriumCake/vibeway)**: a Waybar module that shows how much of your AI coding quota is left.
+Private repos: happy to walk through the code. [akkharawat.ratt@gmail.com](mailto:akkharawat.ratt@gmail.com)
