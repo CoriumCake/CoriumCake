@@ -16,7 +16,7 @@ from the firmware through the server to the dashboard.
 
 ### Featured work
 
-Some of these repositories are private (client work or not released yet).
+Some of these repositories are private.
 I'm happy to walk through the code: email me at [akkharawat.ratt@gmail.com](mailto:akkharawat.ratt@gmail.com).
 
 | Project | What it is | Built with |
