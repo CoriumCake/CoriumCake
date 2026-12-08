@@ -13,7 +13,7 @@ I build stuff for [CatCode](https://catcodehq.com) :3
 - [SHIFT](https://smile-fest-shift.vercel.app) - Multiplayer cipher game for the CS booth at SUT Smile Fest
 - Artist portfolio and print store on Cloudflare (private)
 - [SimpleRemote](https://github.com/CoriumCake/SimpleRemote) - Use your phone's IR blaster as an AC and TV remote
-- [jodbill](https://github.com/CoriumCake/jodbill) - Dorm water and electricity bills, read from a photo of the meter
+- [jodbill](https://jodbill.catcodehq.com) - Dorm water and electricity bills, read from a photo of the meter
 - [Archino](https://github.com/CoriumCake/archino) - Arduino and ESP32 uploader in Rust, with a GUI and a TUI
 
 ### Other things
